@@ -20,13 +20,13 @@
 | `template: string` | the name, without extension |
 | `templateData: Record<string, unknown>` | `it` in the templates |
 
-An address is `address` or `Name <address>`, the name quoted or not (`toAddress()`, `:210`). It is not checked: Mailjet refuses the ones it does not take. The sender is the option `from`.
+An address is `address` or `Name <address>`, the name quoted or not (`toAddress()`, `src/mail.service.ts:210`). It is not checked: Mailjet refuses the ones it does not take. The sender is the option `from`.
 
 ## `IMailReceipt` (`src/mailjet.interfaces.ts:59`)
 
 `{ sent: boolean, recipients: { email, messageId, messageUuid }[] }`: one entry by recipient of `to`, `cc` and `bcc` when sent.
 
-## Engines (`buildEngine()`, `:124-133`)
+## Engines (`buildEngine()`, `src/mail.service.ts:124-133`)
 
 Two `Eta`: `autoEscape: true` for the HTML part, `false` for the subject and the text part. Both: `views: templatesPath`, `autoTrim: false`, `autoFilter: true` with `writeValue()`, `debug: true`, no cache — the files are read at each send.
 
