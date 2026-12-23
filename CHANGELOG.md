@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-23
+
 Initial release.
 
 - `MailService`: `send()` renders a template and sends it through Mailjet (Send API v3.1), `render()` gives its subject
