@@ -1,0 +1,6 @@
+Bonjour <%= it.username %>,
+
+Votre code : <%= it.token %>
+Confirmer mon courriel : <%= it.verifyUrl %>
+
+<%~ include('./signature.text.eta') %>

@@ -1,0 +1,4 @@
+<% layout('/layout.html.eta', { lang: 'fr-CA', title: 'Bienvenue' }) -%>
+<p>Bonjour <%= it.username %>,</p>
+<p>Votre code : <strong><%= it.token %></strong></p>
+<p><a href="<%= it.verifyUrl %>">Confirmer mon courriel</a></p>

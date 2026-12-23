@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="<%= it.lang %>">
+<head>
+    <meta charset="UTF-8">
+    <title><%= it.title %></title>
+</head>
+<body>
+<%~ it.body %>
+</body>
+</html>

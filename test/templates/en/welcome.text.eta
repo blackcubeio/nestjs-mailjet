@@ -1,0 +1,7 @@
+Hello <%= it.username %>,
+
+Your code: <%= it.token %>
+Confirm my address: <%= it.verifyUrl %>
+<% if (it.note !== undefined) { -%>
+<%= it.note %>
+<% } -%>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome</title>
+</head>
+<body>
+<p>Hello <%= it.username %>,</p>
+<p>Your code: <strong><%= it.token %></strong></p>
+<p><a href="<%= it.verifyUrl %>">Confirm my address</a></p>
+<% if (it.note !== undefined) { -%>
+<p><%= it.note %></p>
+<% } -%>
+</body>
+</html>
